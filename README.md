@@ -97,7 +97,7 @@ See [`veins_qos/AI_CONTEXT.md`](veins_qos/AI_CONTEXT.md) for module-level detail
 
 ## Simulation Data
 
-The raw results behind the dissertation are archived on Zenodo: <https://zenodo.org/records/25219008>.
+The raw results behind the dissertation are archived on Zenodo: [doi:10.5281/zenodo.25219008](https://doi.org/10.5281/zenodo.25219008) (version v1; <https://zenodo.org/records/25219008>). The concept DOI [10.5281/zenodo.25219007](https://doi.org/10.5281/zenodo.25219007) always resolves to the latest version.
 
 - One archive, `veins-inet-qos-results.zip` (6.7 GB compressed, 39.4 GB extracted, 376 files): the `.sca`, `.vec`, and `.vci` files of `veins_inet_highway_heavy` (uniform and hotspot), `veins_inet_highway_light`, and `veins_inet_light`.
 - Produced with tag `dissertation-2026-08` (commit `da0d616`).
